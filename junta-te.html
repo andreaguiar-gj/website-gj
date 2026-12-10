@@ -37,14 +37,21 @@
 <a class="saltar" href="#conteudo">Saltar para o conteúdo</a>
 
 <div class="faixa"><a href="missas-do-parto.html"><span>Dia 23 de dezembro cantamos na Missa do Parto «Vem na Fé». Vê o programa <span aria-hidden="true">🌙</span></span></a></div>
+<script>document.documentElement.classList.add('js')</script>
 <header class="cabecalho">
   <div class="contentor">
     <a class="marca" href="index.html"><img src="imagens/logo.webp" alt="Grupo de Jovens Camacha, página inicial" width="640" height="351"></a>
+    <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu-principal">
+      <svg class="icone-abrir" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="icone-fechar" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      Menu
+    </button>
     <nav aria-label="Principal">
-      <ul class="menu">
+      <ul class="menu" id="menu-principal">
         <li><a class="menu-destaque" href="missas-do-parto.html"><svg viewBox="-1 -1 2 2" aria-hidden="true"><use href="#brilho" x="-1" y="-1" width="2" height="2"/></svg>Missas do Parto</a></li>
         <li><a href="index.html#quem-somos">Quem somos</a></li>
         <li><a href="index.html#o-que-fazemos">O que fazemos</a></li>
+        <li><a href="cerimonias.html">Cerimónias</a></li>
         <li><a href="index.html#contactos">Contactos</a></li>
       </ul>
     </nav>
@@ -214,10 +221,10 @@
 
 <footer class="rodape">
   <div class="contentor">
-    <p>© 2026 Associação Grupo de Jovens da Camacha – AGORA<br>NIF 902 152 254</p>
+    <p>© 2026 <a href="associacao.html">Associação Grupo de Jovens da Camacha – AGORA</a><br>NIF 902 152 254</p>
     <div class="rodape-ligacoes">
       <nav class="rodape-menu" aria-label="Páginas do site">
-        <a href="index.html">Início</a><a href="missas-do-parto.html">Missas do Parto</a><a href="junta-te.html">Junta-te</a>
+        <a href="index.html">Início</a><a href="missas-do-parto.html">Missas do Parto</a><a href="cerimonias.html">Cerimónias</a><a href="junta-te.html">Junta-te</a>
       </nav>
       <nav class="rodape-menu rodape-redes" aria-label="Redes sociais"><a href="https://www.instagram.com/gjcamacha/" rel="noopener">Instagram</a><a href="https://www.facebook.com/gjcamacha" rel="noopener">Facebook</a><a href="https://www.tiktok.com/@gjcamacha" rel="noopener">TikTok</a><a href="https://www.youtube.com/@GJCamacha" rel="noopener">YouTube</a><a href="https://www.linkedin.com/company/associa%C3%A7%C3%A3o-agora-grupo-de-jovens-da-camacha/" rel="noopener">LinkedIn</a></nav>
     </div>
@@ -284,6 +291,6 @@
   });
 })();
 </script>
-<script src="js/parto.js" defer></script>
+<script src="js/site.js" defer></script>
 </body>
 </html>
