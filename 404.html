@@ -8,9 +8,8 @@
 <meta name="theme-color" content="#0F183B">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 46 100'%3E%3Cg fill='%230F183B'%3E%3Cpath d='M22 99C11 99 5 90 6 79C7 68 17 63 17 52C17 41 8 36 9 26C11 17 20 13 28 16C37 19 39 30 36 42C33 53 35 62 35 74C35 89 31 99 22 99Z'/%3E%3Cellipse cx='13' cy='8.5' rx='6.5' ry='7.5'/%3E%3Cellipse cx='24' cy='4.8' rx='4.2' ry='4.6'/%3E%3Cellipse cx='32' cy='7' rx='3.6' ry='3.9'/%3E%3Cellipse cx='38.2' cy='12' rx='3.1' ry='3.3'/%3E%3Cellipse cx='42' cy='18.5' rx='2.6' ry='2.8'/%3E%3C/g%3E%3Cpath d='M33 25C37 35 33.5 46 31 56C28.5 67 31.5 77 29 90' fill='none' stroke='%23CD6702' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="imagens/icone-180.png">
-<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/bricolage-grotesque@5/wdth.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/caveat@5/index.css">
+<link rel="preload" href="fontes/bricolage-grotesque-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fontes.css">
 <link rel="stylesheet" href="css/estilo.css">
 </head>
 <body class="pagina-404">
@@ -46,8 +45,8 @@
         <li><a href="index.html#quem-somos">Quem somos</a></li>
         <li><a href="index.html#o-que-fazemos">O que fazemos</a></li>
         <li><a href="cerimonias.html">Cerimónias</a></li>
-        <li><a href="associacao.html">Associação</a></li>
         <li><a href="index.html#contactos">Contactos</a></li>
+        <li class="menu-institucional"><a href="associacao.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.5 12 4l9 5.5M5.5 11v7M10 11v7M14 11v7M18.5 11v7M3 20.5h18"/></svg><span>Associação AGORA</span><small>Estatutos, órgãos sociais e parceiros</small></a></li>
       </ul>
     </nav>
     <a class="botao botao-laranja" href="junta-te.html">Junta-te</a>
@@ -87,14 +86,13 @@
   </section>
 </main>
 <footer class="rodape">
-  <div class="contentor">
-    <p>© 2026 <a href="associacao.html">Associação Grupo de Jovens da Camacha – AGORA</a><br>NIF 902 152 254</p>
-    <div class="rodape-ligacoes">
-      <nav class="rodape-menu" aria-label="Páginas do site">
-        <a href="index.html">Início</a><a href="missas-do-parto.html">Missas do Parto</a><a href="cerimonias.html">Cerimónias</a><a href="associacao.html">A Associação</a><a href="junta-te.html">Junta-te</a>
-      </nav>
-      <nav class="rodape-menu rodape-redes" aria-label="Redes sociais"><a href="https://www.instagram.com/gjcamacha/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/gjcamacha" target="_blank" rel="noopener">Facebook</a><a href="https://www.tiktok.com/@gjcamacha" target="_blank" rel="noopener">TikTok</a><a href="https://www.youtube.com/@GJCamacha" target="_blank" rel="noopener">YouTube</a><a href="https://www.linkedin.com/company/associa%C3%A7%C3%A3o-agora-grupo-de-jovens-da-camacha/" target="_blank" rel="noopener">LinkedIn</a></nav>
+  <div class="contentor rodape-grelha">
+    <div class="rodape-marca">
+      <p>© 2026 <a href="associacao.html">Associação Grupo de Jovens da Camacha – AGORA</a></p>
+      <p>NIF 902 152 254</p>
     </div>
+    <nav aria-label="Páginas do site"><p class="rodape-titulo">Páginas</p><ul class="rodape-lista rodape-lista-2"><li><a href="index.html">Início</a></li><li><a href="missas-do-parto.html">Missas do Parto</a></li><li><a href="cerimonias.html">Cerimónias</a></li><li><a href="associacao.html">A Associação</a></li><li><a href="junta-te.html">Junta-te</a></li><li><a href="privacidade.html">Privacidade</a></li></ul></nav>
+    <nav aria-label="Redes sociais"><p class="rodape-titulo">Redes sociais</p><ul class="rodape-lista"><li><a href="https://www.instagram.com/gjcamacha/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/gjcamacha" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.tiktok.com/@gjcamacha" target="_blank" rel="noopener">TikTok</a></li><li><a href="https://www.youtube.com/@GJCamacha" target="_blank" rel="noopener">YouTube</a></li><li><a href="https://www.linkedin.com/company/associa%C3%A7%C3%A3o-agora-grupo-de-jovens-da-camacha/" target="_blank" rel="noopener">LinkedIn</a></li></ul></nav>
   </div>
 </footer>
 <script src="js/site.js" defer></script>

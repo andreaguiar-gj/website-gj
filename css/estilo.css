@@ -86,6 +86,12 @@
   .menu a { text-decoration: none; font-weight: 600; font-size: 1rem; }
   .menu a:hover { color: var(--azul); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .35em; text-decoration-color: var(--laranja); }
   .cabecalho .botao { min-height: 2.6rem; padding: .5rem 1.2rem; font-size: 1rem; }
+  /* Associação: à parte, depois das páginas do grupo */
+  .menu .menu-institucional { height: 1.9rem; align-items: center; padding-left: 1.75rem; border-left: 1px solid rgba(15,24,59,.2); }
+  .menu-institucional a { display: inline-flex; align-items: center; gap: .45rem; font-size: .95rem; color: var(--azul); }
+  .menu-institucional a[aria-current="page"] { color: var(--marinho); }
+  .menu-institucional svg { width: 1.1rem; height: 1.1rem; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .menu-institucional small { display: none; }
   /* Menu: no telemóvel abre com o botão "Menu" */
   .menu-botao { display: none; }
   @media (max-width: 1180px) {
@@ -108,7 +114,15 @@
     }
     .js .cabecalho.menu-aberto .menu li { display: block; }
     .js .cabecalho.menu-aberto .menu a { display: flex; padding: .9rem 0; font-size: 1.2rem; border-bottom: 1px solid rgba(15,24,59,.1); }
-    .js .cabecalho.menu-aberto .menu li:last-child a { border-bottom: 0; }
+    .js .cabecalho.menu-aberto .menu li:nth-last-child(2) a { border-bottom: 0; }
+    .js .cabecalho.menu-aberto .menu .menu-institucional { height: auto; padding: 0; border-left: 0; margin-top: .6rem; }
+    .js .cabecalho.menu-aberto .menu-institucional a {
+      display: grid; grid-template-columns: auto 1fr; gap: .15rem .8rem; align-items: center; line-height: 1.3;
+      padding: .85rem 1rem; border: 0; border-radius: .75rem; background: var(--ceu); color: var(--marinho); font-size: 1.05rem;
+    }
+    .js .cabecalho.menu-aberto .menu-institucional svg { grid-row: span 2; width: 1.5rem; height: 1.5rem; color: var(--azul); }
+    .js .cabecalho.menu-aberto .menu-institucional small { display: block; font-size: .85rem; font-weight: 500; color: rgba(15,24,59,.68); white-space: normal; }
+    html:not(.js) .menu .menu-institucional { border-left: 0; padding-left: 0; }
     html:not(.js) .cabecalho .contentor { flex-wrap: wrap; padding-block: .6rem; }
     html:not(.js) .cabecalho nav { order: 3; width: 100%; }
     html:not(.js) .menu { flex-wrap: wrap; gap: .35rem 1.1rem; }
@@ -239,7 +253,6 @@
   .rodape .contentor { display: flex; flex-wrap: wrap; gap: 1rem 3rem; justify-content: space-between; align-items: center; }
   .rodape p { margin: 0; }
   .rodape a { color: var(--branco); font-weight: 600; text-underline-offset: .25em; }
-  .rodape-redes { display: flex; gap: 1.25rem; }
 
   /* ================= Página "Junta-te" ================= */
   .topo-junta { background: var(--laranja); }
@@ -427,15 +440,11 @@
 
   /* Destaque da página inicial, versão dezembro */
   .destaque .botoes { margin-top: .25rem; }
-  .rodape-menu { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
+
   .visualmente-oculto { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
   @media (max-width: 640px) { .parto-topo .estrelas use { opacity: .4; } }
 
   /* Redes sociais */
-
-  .rodape-ligacoes { display: grid; gap: .6rem; justify-items: end; }
-  .rodape-redes a { color: rgba(255,255,255,.82); font-weight: 600; }
-  @media (max-width: 700px) { .rodape-ligacoes { justify-items: start; } }
 
   /* Botões de envio do pedido */
   .botoes-envio { display: flex; flex-wrap: wrap; gap: .75rem; }
@@ -628,3 +637,26 @@
   .cartoes-4 .cartao p { font-size: 1rem; line-height: 1.55; }
   /* Junta-te (página inicial): menos espaço vazio entre as pegadas e a onda */
   .junta.seccao { padding-bottom: clamp(5.5rem, 9vw, 7.5rem); }
+
+  /* Página de privacidade */
+  .inst-data { margin: 0; font-size: .95rem; color: rgba(255,255,255,.7); }
+  .texto-legal > * { max-width: 46rem; }
+  .texto-legal h2 { margin-top: 3rem; }
+  .texto-legal h2:first-child { margin-top: 0; }
+  .texto-legal h3 { margin-top: 1.75rem; }
+  .texto-legal p { max-width: none; }
+  .texto-legal .resumo { margin-bottom: 1rem; }
+  .texto-legal a { color: var(--azul-escuro); font-weight: 700; text-underline-offset: .25em; }
+  .privacidade a { color: var(--azul-escuro); font-weight: 700; text-underline-offset: .2em; }
+
+  /* Rodapé em colunas */
+  .rodape { padding-block: 2.5rem 3rem; }
+  .rodape .contentor.rodape-grelha { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) minmax(0, .7fr); gap: 2rem 3rem; align-items: start; justify-content: stretch; }
+  .rodape-marca p { margin: 0 0 .35rem; }
+  .rodape-titulo { margin: 0 0 .75rem; font-weight: 800; font-size: .9rem; color: var(--laranja-claro); }
+  .rodape-lista { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; }
+  .rodape-lista-2 { grid-template-columns: repeat(2, minmax(0, max-content)); column-gap: 2rem; }
+  .rodape-lista a { color: rgba(255,255,255,.88); font-weight: 600; text-decoration: none; }
+  .rodape-lista a:hover { color: var(--branco); text-decoration: underline; text-underline-offset: .25em; text-decoration-color: var(--laranja); }
+  @media (max-width: 860px) { .rodape .contentor.rodape-grelha { grid-template-columns: 1fr 1fr; } .rodape-marca { grid-column: 1 / -1; } }
+  @media (max-width: 480px) { .rodape .contentor.rodape-grelha { grid-template-columns: 1fr; } }
