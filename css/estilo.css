@@ -78,16 +78,27 @@
     backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
     border-bottom: 1px solid rgba(15,24,59,.08);
   }
-  .cabecalho .contentor { display: flex; align-items: center; gap: 2rem; min-height: 4.75rem; }
+  .cabecalho .contentor { display: flex; align-items: center; gap: 1.5rem; min-height: 4.75rem; }
   .marca { margin-right: auto; display: block; flex: none; }
   .marca img { height: 3.5rem; width: auto; max-width: none; aspect-ratio: 640 / 351; }
-  .menu { display: flex; align-items: center; gap: 1.75rem; list-style: none; margin: 0; padding: 0; }
+  .menu { display: flex; align-items: center; gap: 1.25rem; list-style: none; margin: 0; padding: 0; }
   .menu li { display: flex; }
   .menu a { text-decoration: none; font-weight: 600; font-size: 1rem; }
   .menu a:hover { color: var(--azul); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .35em; text-decoration-color: var(--laranja); }
   .cabecalho .botao { min-height: 2.6rem; padding: .5rem 1.2rem; font-size: 1rem; }
+  /* Missas do Parto em destaque, de 1 de dezembro até ao dia em que cantamos */
+  .menu-parto small { display: none; }
+  .epoca-parto .menu .menu-parto a { gap: .4rem; padding: .4rem .8rem .4rem .65rem; margin-block: -.4rem; border-radius: 999px; background: #FCEBD8; box-shadow: inset 0 0 0 1.5px rgba(205,103,2,.4); }
+  .epoca-parto .menu .menu-parto a:hover { text-decoration: none; background: #F9DCBC; color: var(--marinho); }
+  .epoca-parto .menu .menu-parto svg { width: 1rem; height: 1rem; }
+  .epoca-parto .menu { gap: 1.1rem; }
+  .epoca-parto .menu .menu-institucional { padding-left: 1.1rem; }
+  @media (prefers-reduced-motion: no-preference) {
+    .epoca-parto .menu-parto svg { animation: cintilar 3.2s ease-in-out infinite; }
+    @keyframes cintilar { 0%, 68%, 100% { transform: scale(1) rotate(0); } 80% { transform: scale(1.5) rotate(30deg); } 90% { transform: scale(.9) rotate(0); } }
+  }
   /* Associação: à parte, depois das páginas do grupo */
-  .menu .menu-institucional { height: 1.9rem; align-items: center; padding-left: 1.75rem; border-left: 1px solid rgba(15,24,59,.2); }
+  .menu .menu-institucional { height: 1.9rem; align-items: center; padding-left: 1.25rem; border-left: 1px solid rgba(15,24,59,.2); }
   .menu-institucional a { display: inline-flex; align-items: center; gap: .45rem; font-size: .95rem; color: var(--azul); }
   .menu-institucional a[aria-current="page"] { color: var(--marinho); }
   .menu-institucional svg { width: 1.1rem; height: 1.1rem; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
@@ -115,6 +126,13 @@
     .js .cabecalho.menu-aberto .menu li { display: block; }
     .js .cabecalho.menu-aberto .menu a { display: flex; padding: .9rem 0; font-size: 1.2rem; border-bottom: 1px solid rgba(15,24,59,.1); }
     .js .cabecalho.menu-aberto .menu li:nth-last-child(2) a { border-bottom: 0; }
+    .js.epoca-parto .cabecalho.menu-aberto .menu .menu-parto { margin: .6rem 0 .4rem; }
+    .js.epoca-parto .cabecalho.menu-aberto .menu .menu-parto a {
+      display: grid; grid-template-columns: auto 1fr; gap: .15rem .7rem; align-items: center;
+      padding: .85rem 1rem; margin: 0; border: 0; border-radius: .75rem; font-size: 1.2rem; line-height: 1.3;
+    }
+    .js.epoca-parto .cabecalho.menu-aberto .menu .menu-parto svg { grid-row: span 2; width: 1.25rem; height: 1.25rem; }
+    .js.epoca-parto .cabecalho.menu-aberto .menu-parto .parto-longo { display: block; font-size: .9rem; font-weight: 600; color: rgba(15,24,59,.72); }
     .js .cabecalho.menu-aberto .menu .menu-institucional { height: auto; padding: 0; border-left: 0; margin-top: .6rem; }
     .js .cabecalho.menu-aberto .menu-institucional a {
       display: grid; grid-template-columns: auto 1fr; gap: .15rem .8rem; align-items: center; line-height: 1.3;
@@ -345,7 +363,8 @@
   .faixa a:hover span { text-decoration: underline; text-decoration-color: var(--laranja-claro); text-underline-offset: .25em; }
   .faixa svg { width: 1rem; height: 1rem; flex: none; color: var(--laranja-claro); }
   .menu .menu-destaque { display: inline-flex; align-items: center; gap: .35rem; }
-  .menu .menu-destaque svg { width: .9rem; height: .9rem; color: var(--laranja); }
+  .menu .menu-destaque svg { width: .9rem; height: .9rem; color: var(--laranja); flex: none; }
+  .menu li, .menu a { flex-shrink: 0; }
 
   /* Contagem e as nove bolinhas */
   .contagem {
