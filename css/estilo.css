@@ -79,8 +79,8 @@
     border-bottom: 1px solid rgba(15,24,59,.08);
   }
   .cabecalho .contentor { display: flex; align-items: center; gap: 2rem; min-height: 4.75rem; }
-  .marca { margin-right: auto; display: block; }
-  .marca img { height: 3.5rem; width: auto; }
+  .marca { margin-right: auto; display: block; flex: none; }
+  .marca img { height: 3.5rem; width: auto; max-width: none; aspect-ratio: 640 / 351; }
   .menu { display: flex; align-items: center; gap: 1.75rem; list-style: none; margin: 0; padding: 0; }
   .menu li { display: flex; }
   .menu a { text-decoration: none; font-weight: 600; font-size: 1rem; }
@@ -249,10 +249,6 @@
   @media (max-width: 860px) { .contactos .contentor { grid-template-columns: 1fr; } }
 
   /* Rodapé */
-  .rodape { background: var(--marinho); color: rgba(255,255,255,.8); padding-block: 2rem 2.5rem; font-size: 1rem; }
-  .rodape .contentor { display: flex; flex-wrap: wrap; gap: 1rem 3rem; justify-content: space-between; align-items: center; }
-  .rodape p { margin: 0; }
-  .rodape a { color: var(--branco); font-weight: 600; text-underline-offset: .25em; }
 
   /* ================= Página "Junta-te" ================= */
   .topo-junta { background: var(--laranja); }
@@ -649,14 +645,26 @@
   .texto-legal a { color: var(--azul-escuro); font-weight: 700; text-underline-offset: .25em; }
   .privacidade a { color: var(--azul-escuro); font-weight: 700; text-underline-offset: .2em; }
 
-  /* Rodapé em colunas */
-  .rodape { padding-block: 2.5rem 3rem; }
-  .rodape .contentor.rodape-grelha { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) minmax(0, .7fr); gap: 2rem 3rem; align-items: start; justify-content: stretch; }
-  .rodape-marca p { margin: 0 0 .35rem; }
-  .rodape-titulo { margin: 0 0 .75rem; font-weight: 800; font-size: .9rem; color: var(--laranja-claro); }
-  .rodape-lista { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; }
-  .rodape-lista-2 { grid-template-columns: repeat(2, minmax(0, max-content)); column-gap: 2rem; }
-  .rodape-lista a { color: rgba(255,255,255,.88); font-weight: 600; text-decoration: none; }
-  .rodape-lista a:hover { color: var(--branco); text-decoration: underline; text-underline-offset: .25em; text-decoration-color: var(--laranja); }
-  @media (max-width: 860px) { .rodape .contentor.rodape-grelha { grid-template-columns: 1fr 1fr; } .rodape-marca { grid-column: 1 / -1; } }
-  @media (max-width: 480px) { .rodape .contentor.rodape-grelha { grid-template-columns: 1fr; } }
+  /* Rodapé */
+  .rodape { background: var(--marinho); color: rgba(255,255,255,.78); padding-block: 3rem 1.5rem; font-size: 1rem; }
+  .rodape p { margin: 0; }
+  .rodape a { color: var(--branco); font-weight: 600; text-underline-offset: .25em; text-decoration-color: rgba(255,255,255,.4); }
+  .rodape a:hover { text-decoration-color: var(--laranja); }
+  .rodape-grelha { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; gap: 2.5rem 3rem; align-items: start; }
+  .rodape-nome { font-size: 1.05rem; line-height: 1.35; margin-bottom: .85rem !important; text-wrap: balance; }
+  .rodape-nome a { font-weight: 800; text-decoration: none; }
+  .rodape-nome a:hover { text-decoration: underline; }
+  .rodape address { font-style: normal; line-height: 1.65; }
+  .rodape-titulo { margin: 0 0 .85rem !important; font-weight: 800; font-size: .9rem; color: var(--laranja-claro); }
+  .rodape-lista { list-style: none; margin: 0; padding: 0; display: grid; gap: .55rem; }
+  .rodape-lista-2 { grid-template-columns: repeat(2, max-content); column-gap: 2.25rem; }
+  .rodape-lista a { color: rgba(255,255,255,.88); text-decoration: none; }
+  .rodape-lista a:hover { color: var(--branco); text-decoration: underline; text-decoration-color: var(--laranja); }
+  .rodape-base { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem 2rem; margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid rgba(255,255,255,.14); font-size: .9rem; color: rgba(255,255,255,.62); }
+  @media (max-width: 1040px) { .rodape-grelha { grid-template-columns: auto auto; justify-content: start; column-gap: 5rem; } .rodape-marca { grid-column: 1 / -1; } }
+  @media (max-width: 520px) {
+    .rodape-grelha { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+    .rodape-lista-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1.25rem; }
+    .rodape-redes { display: flex; flex-wrap: wrap; gap: .55rem 1.5rem; }
+    .rodape-base { flex-direction: column; }
+  }
