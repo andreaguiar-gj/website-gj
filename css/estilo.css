@@ -264,7 +264,14 @@
   .junta-acao .mao svg { width: 2.5rem; height: 2.5rem; fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; transform: translateY(.6rem); }
   .junta .botao-contorno { border-color: var(--marinho); }
   .trilho-junta { width: 100%; height: max(clamp(6rem, 11vw, 10rem), calc(100vw * 180 / 2880)); margin-top: clamp(1.5rem, 4vw, 3rem); }
-  @media (max-width: 820px) { .junta .contentor { grid-template-columns: 1fr; } }
+  .trilho-junta-movel { display: none; }
+  @media (max-width: 820px) {
+    .junta .contentor { grid-template-columns: 1fr; }
+    /* No telemóvel: a seta aponta para os botões e as pegadas caminham até eles */
+    .junta-acao .mao svg { transform: translateY(.6rem) scaleX(-1); }
+    .trilho-junta { display: none; }
+    .trilho-junta-movel { display: block; width: min(100%, 26rem); height: auto; margin: -.5rem 0 0 auto; }
+  }
 
   /* Contactos */
   .contactos .contentor { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 3rem clamp(2.5rem, 6vw, 6rem); align-items: start; }
@@ -541,6 +548,7 @@
   }
   .nota-cedo { margin: 2.75rem 0 0; color: rgba(255,255,255,.86); font-size: 1.125rem; }
   .campos-lado-iguais { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  @media (max-width: 480px) { .campos-lado-iguais { grid-template-columns: 1fr; } }
   .formulario select, .formulario input[type="date"] {
     width: 100%; font: inherit; color: var(--marinho); min-height: 3.2rem;
     padding: .75rem 1rem; border: 2px solid #C6CDE3; border-radius: .85rem; background: var(--branco);
@@ -592,6 +600,7 @@
   .factos { margin: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem 2rem; padding-top: 1.75rem; border-top: 1px solid rgba(255,255,255,.25); }
   .factos dt { font-size: .95rem; font-weight: 700; color: var(--laranja-claro); margin-bottom: .3rem; }
   .factos dd { margin: 0; font-weight: 600; line-height: 1.45; }
+  .factos .factos-mapa { display: inline-block; margin-top: .45rem; font-weight: 700; font-size: .95rem; color: var(--laranja-claro); text-underline-offset: .25em; }
   .factos dd span { display: inline-block; margin-top: .2rem; font-weight: 400; font-size: .95rem; color: rgba(255,255,255,.75); }
   @media (max-width: 960px) { .factos { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 520px) { .factos { grid-template-columns: 1fr; } }
@@ -723,6 +732,8 @@
   .rodape-logo { display: block; width: fit-content; margin: -.35rem 0 1rem; }
   .rodape-logo img { height: 4.25rem; width: auto; max-width: none; aspect-ratio: 292 / 160; }
   .rodape address { font-style: normal; line-height: 1.65; }
+  .rodape .rodape-morada { color: inherit; font-weight: 400; text-decoration: none; }
+  .rodape .rodape-morada:hover { color: var(--branco); text-decoration: underline; }
   .rodape-titulo { margin: 0 0 .85rem !important; font-weight: 800; font-size: .9rem; color: var(--laranja-claro); }
   .rodape-lista { list-style: none; margin: 0; padding: 0; display: grid; gap: .55rem; }
   .rodape-lista-2 { grid-template-columns: repeat(2, max-content); column-gap: 2.25rem; }
