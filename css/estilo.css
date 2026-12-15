@@ -491,6 +491,40 @@
   .novena li.nossa { border-color: var(--laranja-claro); border-width: 3px; box-shadow: 0 0 0 3px rgba(233,138,44,.35); }
   .dia { align-content: center; }
 
+  /* A nossa missa: cartão verde com as cores do folheto, abre o PDF */
+  .folheto {
+    --verde: #576611; --creme: #F7F4CA;
+    position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1.75rem; align-items: center;
+    max-width: 40rem; margin: .5rem 0 3rem; padding: 2rem 2rem 2.25rem 2.25rem; border-radius: 1.5rem;
+    background: var(--verde); color: var(--creme); text-decoration: none;
+    box-shadow: .45rem .45rem 0 var(--laranja); transform: rotate(-1deg);
+    transition: transform .2s ease, box-shadow .2s ease;
+  }
+  a.folheto:hover { transform: rotate(-1deg) translateY(-4px); box-shadow: .55rem .7rem 0 var(--laranja); }
+  a.folheto:focus-visible { outline: 3px solid var(--laranja-claro); outline-offset: 5px; }
+  .folheto-texto { display: grid; gap: .3rem; justify-items: start; }
+  .folheto-data { font-weight: 800; font-size: 1.4rem; line-height: 1.1; }
+  .folheto-data strong { display: block; font-size: 4.5rem; line-height: .85; font-stretch: 78%; }
+  .folheto-meta, .folheto-nota { color: rgba(247,244,202,.85); font-size: 1rem; }
+  .folheto-meta { font-weight: 700; }
+  .folheto-nome { margin-top: .5rem; font-weight: 800; font-size: 1.75rem; line-height: 1.15; }
+  .folheto-texto { grid-column: 1; grid-row: 1; }
+  .folheto-capa { grid-column: 2; grid-row: 1 / span 2; }
+  .folheto-acao { grid-column: 1; grid-row: 2; justify-self: start; align-self: start; white-space: nowrap; display: inline-flex; align-items: center; gap: .5rem; margin-top: -.5rem; padding: .6rem 1.15rem; border-radius: 999px; background: var(--creme); color: var(--verde); font-weight: 800; }
+  a.folheto:hover .folheto-acao { background: var(--branco); }
+  .folheto-acao svg { flex: none; width: 1.15rem; height: 1.15rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+  .folheto-capa { width: 10.5rem; height: auto; border-radius: .35rem; box-shadow: 0 .75rem 1.5rem rgba(0,0,0,.35); transform: rotate(4deg); }
+  .folheto .dia-selo { bottom: -.9rem; right: 1.75rem; }
+  .folheto .dia-etiqueta { top: -.8rem; right: 1.75rem; }
+  @media (max-width: 560px) {
+    .folheto { grid-template-columns: minmax(0, 1fr) 6.75rem; gap: 1rem; padding: 1.5rem 1.25rem 1.9rem 1.5rem; }
+    .folheto-capa { width: 6.75rem; grid-row: 1; }
+    .folheto-acao { grid-column: 1 / -1; justify-self: stretch; justify-content: center; margin-top: 0; }
+    .folheto-data strong { font-size: 3.6rem; }
+    .folheto-nome { font-size: 1.45rem; }
+  }
+  @media (max-width: 360px) { .folheto-acao { white-space: normal; text-align: center; padding-inline: .9rem; } }
+
   /* Página Cerimónias */
   .autocolante-marinho {
     background: var(--marinho); color: var(--branco); transform: rotate(-9deg);
