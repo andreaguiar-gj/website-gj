@@ -264,13 +264,11 @@
   .junta-acao .mao svg { width: 2.5rem; height: 2.5rem; fill: none; stroke: currentColor; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; transform: translateY(.6rem); }
   .junta .botao-contorno { border-color: var(--marinho); }
   .trilho-junta { width: 100%; height: max(clamp(6rem, 11vw, 10rem), calc(100vw * 180 / 2880)); margin-top: clamp(1.5rem, 4vw, 3rem); }
-  .trilho-junta-movel { display: none; }
   @media (max-width: 820px) {
     .junta .contentor { grid-template-columns: 1fr; }
-    /* No telemóvel: a seta aponta para os botões e as pegadas caminham até eles */
+    /* No telemóvel: a seta aponta para os botões e não há pegadas (ficavam a ocupar espaço sem acrescentar nada) */
     .junta-acao .mao svg { transform: translateY(.6rem) scaleX(-1); }
     .trilho-junta { display: none; }
-    .trilho-junta-movel { display: block; width: min(100%, 26rem); height: auto; margin: -.5rem 0 0 auto; }
   }
 
   /* Contactos */
