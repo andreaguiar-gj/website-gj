@@ -612,6 +612,19 @@
   .resumo-contactos > div { grid-template-columns: 7.5rem minmax(0, 1fr); }
   @media (max-width: 640px) { .resumo > div, .resumo-contactos > div { grid-template-columns: 1fr; } }
   .inst-nota { margin: 1.5rem 0 0; font-size: 1rem; }
+  .inst-documento {
+    display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 1rem 1.25rem; align-items: center;
+    margin-top: 2rem; padding: 1.25rem 1.5rem; background: var(--branco); border: 1px solid rgba(15,24,59,.12); border-radius: .9rem;
+  }
+  .inst-seccao .inst-documento p { margin: 0; max-width: none; }
+  .inst-documento-titulo { font-weight: 800; color: var(--marinho) !important; margin-bottom: .2rem !important; }
+  .inst-documento-icone { display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 50%; background: var(--ceu); color: var(--azul); }
+  .inst-documento-icone svg { width: 1.4rem; height: 1.4rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round; }
+  .inst-documento .botao { white-space: nowrap; }
+  @media (max-width: 720px) {
+    .inst-documento { grid-template-columns: auto minmax(0, 1fr); align-items: start; padding: 1.25rem; }
+    .inst-documento .botao { grid-column: 1 / -1; justify-self: stretch; text-align: center; justify-content: center; }
+  }
   .inst-vazio { margin: 0; max-width: 40rem; padding: 1.25rem 1.5rem; border: 2px dashed rgba(15,24,59,.25); border-radius: 1rem; }
 
   .orgaos { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1.5rem; }
