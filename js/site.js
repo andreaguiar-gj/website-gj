@@ -1,3 +1,9 @@
+/* Deslizar suave só depois de a página carregar (ver estilo.css) */
+(() => {
+  const ligar = () => requestAnimationFrame(() => requestAnimationFrame(() => document.documentElement.classList.add('rolar-suave')));
+  if (document.readyState === 'complete') ligar(); else window.addEventListener('load', ligar, { once: true });
+})();
+
 /* Menu do telemóvel */
 (() => {
   const cab = document.querySelector('.cabecalho');
@@ -17,10 +23,6 @@
   const agora = new Date();
   const iso = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
   const hoje = iso(agora);
-
-  // A faixa de anúncio só aparece de 1 a 24 de dezembro.
-  const faixa = document.querySelector('.faixa');
-  if (faixa && !(agora.getMonth() === 11 && agora.getDate() <= 24)) faixa.hidden = true;
 
   const fonte = document.getElementById('dados-parto');
   if (!fonte) return;

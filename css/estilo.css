@@ -17,7 +17,11 @@
 
   *, *::before, *::after { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; }
-  @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+  .js:not(.epoca-parto) .faixa { display: none; }
+
+  /* Deslizar suave só nos cliques dentro da página: a classe entra depois de a página carregar,
+     por isso quem chega de outra página (ex.: index.html#contactos) vai direto ao sítio, sem percorrer a página toda. */
+  @media (prefers-reduced-motion: no-preference) { html.rolar-suave { scroll-behavior: smooth; } }
   body {
     margin: 0;
     font-family: "Bricolage Grotesque Variable", "Bricolage Grotesque", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -233,6 +237,7 @@
   .cartao-marinho { --fundo: var(--marinho); --cor: var(--branco); --sombra: var(--laranja); --icone-fundo: rgba(255,255,255,.12); --inclinar: 1.2deg; }
   .cartao-branco { --inclinar: -.8deg; }
   .cartao-laranja { --fundo: var(--laranja); --icone-fundo: rgba(255,255,255,.3); --inclinar: 1.5deg; }
+  .cartao-laranja p { opacity: 1; }
 
   @media (max-width: 960px) { .cartoes { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 640px) {
@@ -370,7 +375,7 @@
   .contagem {
     display: inline-flex; align-items: center; gap: .5rem; margin: 0 0 1.25rem;
     padding: .45rem 1.1rem; border-radius: 999px; font-weight: 750; font-size: 1.0625rem;
-    background: rgba(255,255,255,.14); border: 2px solid rgba(255,255,255,.38); color: var(--branco);
+    background: rgba(15,24,59,.35); border: 2px solid rgba(255,255,255,.38); color: var(--branco);
   }
   .contagem svg { width: 1.1rem; height: 1.1rem; flex: none; color: var(--laranja-claro); }
   .novena { display: flex; flex-wrap: wrap; gap: .45rem; list-style: none; margin: 0 0 1.75rem; padding: 0; }
