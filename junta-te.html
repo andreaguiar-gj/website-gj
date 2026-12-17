@@ -3,306 +3,76 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Junta-te ao grupo – Grupo de Jovens da Camacha</title>
-<meta name="description" content="Queres fazer parte do Grupo de Jovens da Camacha? Vê como entrar em três passos e envia-nos o teu pedido.">
-<meta name="theme-color" content="#CD6702">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Junta-te ao Grupo de Jovens da Camacha">
-<meta property="og:description" content="Gostas de conviver, fazer coisas novas, sair do sofá ou simplesmente marcar pela diferença? Há lugar para ti!">
-<meta property="og:url" content="https://gjcamacha.pt/junta-te">
-<meta property="og:locale" content="pt_PT">
+<title>Fomos dar uma volta – Grupo de Jovens da Camacha</title>
+<meta name="description" content="O site do Grupo de Jovens da Camacha foi dar uma volta.">
+<meta name="theme-color" content="#E9EDF8">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 46 100'%3E%3Cg fill='%230F183B'%3E%3Cpath d='M22 99C11 99 5 90 6 79C7 68 17 63 17 52C17 41 8 36 9 26C11 17 20 13 28 16C37 19 39 30 36 42C33 53 35 62 35 74C35 89 31 99 22 99Z'/%3E%3Cellipse cx='13' cy='8.5' rx='6.5' ry='7.5'/%3E%3Cellipse cx='24' cy='4.8' rx='4.2' ry='4.6'/%3E%3Cellipse cx='32' cy='7' rx='3.6' ry='3.9'/%3E%3Cellipse cx='38.2' cy='12' rx='3.1' ry='3.3'/%3E%3Cellipse cx='42' cy='18.5' rx='2.6' ry='2.8'/%3E%3C/g%3E%3Cpath d='M33 25C37 35 33.5 46 31 56C28.5 67 31.5 77 29 90' fill='none' stroke='%23CD6702' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
-<link rel="canonical" href="https://gjcamacha.pt/junta-te">
-<meta property="og:image" content="https://gjcamacha.pt/imagens/partilha.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="apple-touch-icon" href="imagens/icone-180.png">
-<link rel="preload" href="fontes/bricolage-grotesque-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/fontes.css">
-<script>document.documentElement.classList.add('js');(function(){var d=new Date(),h=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');if(h>='2026-12-01'&&h<='2026-12-23')document.documentElement.classList.add('epoca-parto')})()</script>
-<link rel="stylesheet" href="css/estilo.css">
+<style>
+/* Fontes servidas pelo próprio site (sem pedidos a serviços externos). Bricolage Grotesque e Caveat, licença SIL Open Font License. */
+@font-face {
+  font-family: 'Bricolage Grotesque Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 800;
+  font-stretch: 75% 100%;
+  src: url(/fontes/bricolage-grotesque-latin-ext-wdth-normal.woff2) format('woff2-variations');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Bricolage Grotesque Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 800;
+  font-stretch: 75% 100%;
+  src: url(/fontes/bricolage-grotesque-latin-wdth-normal.woff2) format('woff2-variations');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Caveat Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400 700;
+  src: url(/fontes/caveat-latin-ext-wght-normal.woff2) format('woff2-variations');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Caveat Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400 700;
+  src: url(/fontes/caveat-latin-wght-normal.woff2) format('woff2-variations');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
+  :root { --marinho: #0F183B; --azul: #4B63A5; --laranja: #CD6702; --laranja-claro: #F0913A; --ceu: #E9EDF8; --branco: #fff; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; min-height: 100%; }
+  body {
+    min-height: 100dvh; display: grid; place-items: center; overflow-x: hidden;
+    background: var(--ceu); color: var(--marinho);
+    font-family: "Bricolage Grotesque Variable", system-ui, sans-serif; font-size: 1.125rem; line-height: 1.55;
+    
+  }
+  .pausa { position: relative; z-index: 2; width: min(100% - 2.5rem, 36rem); padding: 3rem 0; text-align: center; }
+  .logo { width: 11rem; height: auto; }
+  h1 {
+    margin: 1.75rem 0 0; font-size: clamp(3rem, 12vw, 5.5rem); line-height: .92; font-weight: 800;
+    font-stretch: 78%; letter-spacing: -.01em;
+  }
+  h1 span { display: block; color: var(--laranja); }
+
+
+  @media (max-width: 480px) {
+    body { font-size: 1.05rem; }
+    .pausa { padding-top: 2rem; }
+    .logo { width: 9rem; }
+  }
+</style>
 </head>
-<body class="pagina-junta">
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-<defs>
-<symbol id="pe" viewBox="0 0 46 100">
-  <path fill="currentColor" d="M22 99C11 99 5 90 6 79C7 68 17 63 17 52C17 41 8 36 9 26C11 17 20 13 28 16C37 19 39 30 36 42C33 53 35 62 35 74C35 89 31 99 22 99Z"/>
-  <ellipse fill="currentColor" cx="13" cy="8.5" rx="6.5" ry="7.5"/>
-  <ellipse fill="currentColor" cx="24" cy="4.8" rx="4.2" ry="4.6"/>
-  <ellipse fill="currentColor" cx="32" cy="7" rx="3.6" ry="3.9"/>
-  <ellipse fill="currentColor" cx="38.2" cy="12" rx="3.1" ry="3.3"/>
-  <ellipse fill="currentColor" cx="42" cy="18.5" rx="2.6" ry="2.8"/>
-  <path d="M33 25C37 35 33.5 46 31 56C28.5 67 31.5 77 29 90" fill="none" stroke="var(--risca, #CD6702)" stroke-width="2.8" stroke-linecap="round"/>
-</symbol>
-<symbol id="brilho" viewBox="-1 -1 2 2">
-  <path fill="currentColor" d="M0-1C.1-.1.1-.1 1 0C.1.1.1.1 0 1C-.1.1-.1.1-1 0C-.1-.1-.1-.1 0-1Z"/>
-</symbol>
-</defs>
-</svg>
-<a class="saltar" href="#conteudo">Saltar para o conteúdo</a>
-
-<aside class="faixa" aria-label="Destaque"><a href="missas-do-parto"><span>Dia 23 de dezembro cantamos na Missa do Parto «Vem na Fé». Vê o programa <span aria-hidden="true">🌙</span></span></a></aside>
-
-<header class="cabecalho">
-  <div class="contentor">
-    <a class="marca" href="/"><img src="imagens/logo.webp" alt="Grupo de Jovens Camacha, página inicial" width="640" height="351"></a>
-    <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu-principal">
-      <svg class="icone-abrir" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-      <svg class="icone-fechar" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
-      Menu
-    </button>
-    <nav aria-label="Principal">
-      <ul class="menu" id="menu-principal">
-        <li class="menu-parto"><a class="menu-destaque" href="missas-do-parto"><svg viewBox="-1 -1 2 2" aria-hidden="true"><use href="#brilho" x="-1" y="-1" width="2" height="2"/></svg><span>Missas do Parto</span><small class="parto-longo">Dia 23 cantamos na «Vem na Fé»</small></a></li>
-        <li><a href="/#quem-somos">Quem somos</a></li>
-        <li><a href="/#o-que-fazemos">O que fazemos</a></li>
-        <li><a href="cerimonias">Cerimónias</a></li>
-        <li><a href="/#contactos">Contactos</a></li>
-        <li class="menu-institucional"><a href="associacao"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.5 12 4l9 5.5M5.5 11v7M10 11v7M14 11v7M18.5 11v7M3 20.5h18"/></svg><span>Associação AGORA</span><small>Estatutos e parceiros</small></a></li>
-      </ul>
-    </nav>
-    <a class="botao botao-marinho" href="#pedido" aria-current="page">Junta-te</a>
-  </div>
-</header>
-
-<main id="conteudo">
-
-  <section class="topo topo-junta com-onda" aria-labelledby="titulo">
-    <div class="contentor">
-      <div>
-        <h1 id="titulo">Junta-te ao grupo!&nbsp;<span aria-hidden="true">🙌</span></h1>
-        <p class="topo-lead">Gostas de conviver, fazer coisas novas, sair do sofá ou simplesmente marcar pela diferença? Há lugar para ti! Vê como fazer parte em três passos ou manda-nos mensagem no WhatsApp.</p>
-        <div class="botoes">
-          <a class="botao botao-marinho" href="#pedido">Fazer o pedido</a>
-          <a class="botao botao-contorno" href="#como-entrar">Ver como entrar</a>
-        </div>
-      </div>
-      <div class="topo-arte">
-        <svg class="arte-topo arte-junta" viewBox="0 0 640 620" aria-hidden="true" focusable="false">
-  <path fill="#0F183B" d="M300 52C450 26 590 110 604 262C618 410 560 548 410 590C262 632 96 584 50 440C6 302 70 178 160 112C200 82 248 60 300 52Z"/>
-  <circle cx="560" cy="540" r="40" fill="none" stroke="#FFFFFF" stroke-width="10" opacity=".7"/>
-  <circle cx="70" cy="120" r="22" fill="#4B63A5"/>
-  <g fill="#FFFFFF"><circle cx="40" cy="480" r="4.5"/><circle cx="62" cy="480" r="4.5"/><circle cx="84" cy="480" r="4.5"/><circle cx="40" cy="502" r="4.5"/><circle cx="62" cy="502" r="4.5"/><circle cx="84" cy="502" r="4.5"/><circle cx="40" cy="524" r="4.5"/><circle cx="62" cy="524" r="4.5"/><circle cx="84" cy="524" r="4.5"/></g>
-  <use href="#brilho" x="574" y="98" width="44" height="44" style="color:#FFFFFF"/>
-  <use href="#brilho" x="108" y="288" width="24" height="24" style="color:#4B63A5"/>
-  <g style="color:#FFFFFF; --risca:#CD6702">
-  <g transform="translate(212.9 584.3) rotate(32.0) scale(0.95)"><use href="#pe" class="passo" style="--i:0" x="-23" y="-50" width="46" height="100"/></g>
-<g transform="translate(219.0 472.7) rotate(36.0) scale(0.95) scale(-1 1)"><use href="#pe" class="passo" style="--i:1" x="-23" y="-50" width="46" height="100"/></g>
-<g transform="translate(318.0 428.3) rotate(40.0) scale(0.95)"><use href="#pe" class="passo" style="--i:2" x="-23" y="-50" width="46" height="100"/></g>
-<g transform="translate(339.6 318.6) rotate(44.0) scale(0.95) scale(-1 1)"><use href="#pe" class="passo" style="--i:3" x="-23" y="-50" width="46" height="100"/></g>
-<g transform="translate(443.8 288.4) rotate(48.0) scale(0.95)"><use href="#pe" class="passo" style="--i:4" x="-23" y="-50" width="46" height="100"/></g>
-<g transform="translate(480.4 182.8) rotate(52.0) scale(0.95) scale(-1 1)"><use href="#pe" class="passo" style="--i:5" x="-23" y="-50" width="46" height="100"/></g>
-  </g>
-</svg>
-        <p class="autocolante autocolante-branco"><span>há lugar <strong>para ti!</strong></span></p>
-      </div>
-    </div>
-    <svg class="onda" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path fill="#4B63A5" d="M0 74C300 14 560 14 820 64C1080 114 1280 104 1440 44L1440 141L0 141Z"/><path fill="#E9EDF8" d="M0 104C320 44 600 44 860 89C1100 129 1300 124 1440 74L1440 141L0 141Z"/></svg>
-  </section>
-
-  <section class="seccao fazemos com-onda" aria-labelledby="t-encontras">
-    <div class="contentor">
-      <h2 id="t-encontras">O que encontras no grupo&nbsp;<span aria-hidden="true">💙</span></h2>
-      <p class="intro">Aqui fazemos um bocadinho de tudo, e fazemos tudo juntos!</p>
-      <ul class="cartoes cartoes-4">
-        <li class="cartao cartao-azul">
-          <div class="icone"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9.5" r="2.5"/><path d="M3 20c.6-3.6 3-5.6 6-5.6s5.4 2 6 5.6"/><path d="M15.5 14.6c2.6.1 4.6 1.9 5.2 5.1"/></svg></div>
-          <h3>Uma família</h3>
-          <p>Aqui cada um tem características essenciais que fazem deste Grupo algo diferente. Apoiamo-nos, rimos, divertimo-nos, mas também aprendemos uns com os outros.</p>
-        </li>
-        <li class="cartao cartao-marinho">
-          <div class="icone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.8-4.9 4.5 1.3 6.5L12 17l-5.9 3.3 1.3-6.5-4.9-4.5 6.6-.8z"/></svg></div>
-          <h3>A fé é partilhada</h3>
-          <p>Porque rezar não tem de ser uma seca e, aqui, fazemo-lo das mais variadas formas, sem nunca esquecer o essencial.</p>
-        </li>
-        <li class="cartao cartao-laranja">
-          <div class="icone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 4.9a5.2 5.2 0 0 0-7.4 0L12 6l-1-1.1a5.2 5.2 0 0 0-7.4 7.4l1 1.1L12 20.8l7.4-7.4 1-1.1a5.2 5.2 0 0 0 0-7.4z"/></svg></div>
-          <h3>Mãos à obra</h3>
-          <p>Ações solidárias, ativos na Comunidade a fazer a diferença na vida de quem se cruza connosco. Não esquecer a diversão, porque é aí que mais se aprende.</p>
-        </li>
-        <li class="cartao cartao-branco">
-          <div class="icone"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.3 1.1 2.2h5c0-.9.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/></svg></div>
-          <h3>Desde cedo</h3>
-          <p>A partir do 9.º ano contamos contigo!</p>
-        </li>
-      </ul>
-    </div>
-    <svg class="onda" viewBox="0 0 1440 140" preserveAspectRatio="none" style="transform:scaleX(-1)" aria-hidden="true" focusable="false"><path fill="#0F183B" d="M0 96C360 140 700 22 1060 70C1250 96 1360 84 1440 62L1440 141L0 141Z"/></svg>
-  </section>
-
-  <section class="seccao passos com-onda" id="como-entrar" aria-labelledby="t-passos">
-    <div class="contentor">
-      <h2 id="t-passos">Três passos para entrar&nbsp;<span aria-hidden="true">👣</span></h2>
-      <ol class="lista-passos">
-        <li>
-          <span class="passo-marca" aria-hidden="true"><svg class="pegada" viewBox="0 0 46 100"><use href="#pe"/></svg><span class="passo-num">1</span></span>
-          <h3>Ter vontade</h3>
-          <p>De fazer algo diferente, de arriscar e de ser feliz. Podes sempre trazer alguém para não vires sozinho.</p>
-        </li>
-        <li>
-          <span class="passo-marca" aria-hidden="true"><svg class="pegada" viewBox="0 0 46 100"><use href="#pe"/></svg><span class="passo-num">2</span></span>
-          <h3>Contacta-nos</h3>
-          <p>Envia-nos uma mensagem pelas redes sociais, WhatsApp ou email e aguarda a nossa resposta!</p>
-        </li>
-        <li>
-          <span class="passo-marca" aria-hidden="true"><svg class="pegada" viewBox="0 0 46 100"><use href="#pe"/></svg><span class="passo-num">3</span></span>
-          <h3>Visita-nos</h3>
-          <p>Vamos convidar-te a visitar a nossa sede na Casa das Mirandas, sem compromisso.</p>
-        </li>
-      </ol>
-    </div>
-    <svg class="onda" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path fill="#CD6702" d="M0 74C300 14 560 14 820 64C1080 114 1280 104 1440 44L1440 141L0 141Z"/><path fill="#FFFFFF" d="M0 104C320 44 600 44 860 89C1100 129 1300 124 1440 74L1440 141L0 141Z"/></svg>
-  </section>
-
-  <section class="seccao pedido com-onda" id="pedido" aria-labelledby="t-pedido">
-    <div class="contentor">
-      <div class="pedido-texto">
-        <h2 id="t-pedido">Faz o teu pedido&nbsp;<span aria-hidden="true">✍️</span></h2>
-        <p>Preenche os teus dados e escolhe como queres enviar: pelo WhatsApp ou por email. A mensagem vai já escrita, só tens de carregar em enviar.</p>
-        <p class="pedido-alternativa">Preferes falar connosco diretamente?<br>Manda mensagem no WhatsApp para o <a href="https://wa.me/351934544799?text=Ol%C3%A1%21%20%F0%9F%91%8B%20Gostava%20de%20saber%20mais%20sobre%20o%20Grupo%20de%20Jovens%20da%20Camacha." target="_blank" rel="noopener">934 544 799</a> ou um email para <a href="mailto:agora@gjcamacha.pt">agora@gjcamacha.pt</a>.</p>
-        <p class="mao pedido-nota" aria-hidden="true">estamos à tua espera!</p>
-      </div>
-
-      <form class="formulario" id="form-pedido" novalidate>
-        <div class="campo">
-          <label for="nome">Nome</label>
-          <input id="nome" name="nome" type="text" autocomplete="name" required aria-describedby="erro-nome">
-          <p class="erro" id="erro-nome"></p>
-        </div>
-        <div class="campos-lado">
-          <div class="campo campo-idade">
-            <label for="idade">Idade</label>
-            <input id="idade" name="idade" type="number" inputmode="numeric" min="1" max="99" required aria-describedby="erro-idade">
-            <p class="erro" id="erro-idade"></p>
-          </div>
-          <div class="campo">
-            <label for="contacto">Email ou telemóvel</label>
-            <input id="contacto" name="contacto" type="text" autocomplete="email" aria-describedby="ajuda-contacto erro-contacto">
-            <p class="ajuda" id="ajuda-contacto">Só precisas de preencher se enviares por email.</p>
-            <p class="erro" id="erro-contacto"></p>
-          </div>
-        </div>
-        <p class="aviso-pais" id="aviso-pais" hidden>Tens menos de 18 anos? Então fala com os teus pais antes de enviares o pedido.&nbsp;<span aria-hidden="true">👍</span></p>
-        <div class="campo">
-          <label for="mensagem">Queres contar-nos mais alguma coisa? <span class="opcional">(opcional)</span></label>
-          <textarea id="mensagem" name="mensagem" rows="4"></textarea>
-        </div>
-        <div class="botoes-envio">
-          <button class="botao botao-laranja" type="submit" name="via" value="whatsapp">Enviar pelo WhatsApp</button>
-          <button class="botao botao-contorno" type="submit" name="via" value="email">Enviar por email</button>
-        </div>
-        <p class="estado" id="estado" role="status" hidden>Pronto!<span aria-hidden="true"> 🎉</span> A mensagem abriu com o teu pedido. Só falta carregares em enviar.</p>
-        <p class="privacidade">Usamos estes dados só para te responder.&nbsp;<span aria-hidden="true">🔒</span> <a href="privacidade">Saber mais</a></p>
-      </form>
-    </div>
-    <svg class="onda" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path fill="#E9EDF8" d="M0 96C360 140 700 22 1060 70C1250 96 1360 84 1440 62L1440 141L0 141Z"/></svg>
-  </section>
-
-  <section class="seccao perguntas com-onda" aria-labelledby="t-perguntas">
-    <div class="contentor">
-      <h2 id="t-perguntas">Perguntas frequentes&nbsp;<span aria-hidden="true">🤔</span></h2>
-      <div class="lista-perguntas">
-        <details>
-          <summary>Preciso de saber cantar ou tocar?</summary>
-          <p>Nada disso! No grupo fazemos um pouco de tudo, juntos: cantamos, organizamos eventos, fazemos ações solidárias e convivemos. Não é preciso jeito especial, só vontade.</p>
-        </details>
-        <details>
-          <summary>Com que idade posso fazer parte?</summary>
-          <p>A partir do 9.º ano estás pronto(a) a fazer parte da nossa Família!</p>
-        </details>
-        <details>
-          <summary>Quando e onde são os encontros?</summary>
-          <p>Prepara-te para teres umas horinhas de sábado dinâmicas, na nossa sede na <a href="https://maps.app.goo.gl/qsqBy7pXH628m3ee9" target="_blank" rel="noopener">Casa das Mirandas</a>.</p>
-        </details>
-        <details>
-          <summary>Tenho menos de 18 anos, os meus pais precisam de saber?</summary>
-          <p>Sim, fala com eles e diz-lhes que queres fazer mais por ti e pela tua comunidade!</p>
-        </details>
-      </div>
-    </div>
-    <svg class="onda" viewBox="0 0 1440 140" preserveAspectRatio="none" style="transform:scaleX(-1)" aria-hidden="true" focusable="false"><path fill="#4B63A5" d="M0 74C300 14 560 14 820 64C1080 114 1280 104 1440 44L1440 141L0 141Z"/><path fill="#0F183B" d="M0 104C320 44 600 44 860 89C1100 129 1300 124 1440 74L1440 141L0 141Z"/></svg>
-  </section>
-
+<body>
+<main class="pausa">
+  <img class="logo" src="/imagens/logo.webp" alt="Grupo de Jovens Camacha" width="320" height="176">
+  <h1>Fomos dar <span>uma volta</span></h1>
 </main>
-
-<footer class="rodape">
-  <div class="contentor">
-    <div class="rodape-grelha">
-      <div class="rodape-marca">
-        <a class="rodape-logo" href="/"><img src="imagens/logo-escuro.webp" alt="Grupo de Jovens Camacha, página inicial" width="292" height="160" loading="lazy"></a>
-        <address><a class="rodape-morada" href="https://maps.app.goo.gl/J8TG4VaF7ZorVKh48" target="_blank" rel="noopener">Caminho da Casa das Mirandas, n.º&nbsp;16<br>Casais de Além, 9135-381 Camacha</a><br><a href="mailto:agora@gjcamacha.pt">agora@gjcamacha.pt</a></address>
-      </div>
-      <nav aria-label="Páginas do site"><p class="rodape-titulo">Páginas</p><ul class="rodape-lista rodape-lista-2"><li><a href="/">Início</a></li><li><a href="missas-do-parto">Missas do Parto</a></li><li><a href="cerimonias">Cerimónias</a></li><li><a href="junta-te">Junta-te</a></li><li><a href="associacao">Associação AGORA</a></li><li><a href="privacidade">Privacidade</a></li></ul></nav>
-      <nav aria-label="Redes sociais"><p class="rodape-titulo">Segue-nos</p><ul class="rodape-redes"><li><a href="https://www.instagram.com/gjcamacha/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/gjcamacha" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.tiktok.com/@gjcamacha" target="_blank" rel="noopener">TikTok</a></li><li><a href="https://www.youtube.com/@GJCamacha" target="_blank" rel="noopener">YouTube</a></li><li><a href="https://www.linkedin.com/company/associa%C3%A7%C3%A3o-agora-grupo-de-jovens-da-camacha/" target="_blank" rel="noopener">LinkedIn</a></li></ul></nav>
-    </div>
-    <div class="rodape-base">
-      <p>© 2026 <a href="associacao">Associação Grupo de Jovens da <span class="sem-quebra">Camacha – AGORA</span></a></p>
-      <p>NIF 902 152 254</p>
-    </div>
-  </div>
-</footer>
-
-<script>
-(() => {
-  const f = document.getElementById('form-pedido');
-  if (!f) return;
-  const idade = f.elements.idade;
-  const aviso = document.getElementById('aviso-pais');
-  const estado = document.getElementById('estado');
-
-  idade.addEventListener('input', () => {
-    const v = parseInt(idade.value, 10);
-    aviso.hidden = !(v > 0 && v < 18);
-  });
-
-  const marcarErro = (campo, msg) => {
-    const caixa = campo.closest('.campo');
-    caixa.classList.toggle('campo-com-erro', Boolean(msg));
-    campo.setAttribute('aria-invalid', msg ? 'true' : 'false');
-    caixa.querySelector('.erro').textContent = msg;
-  };
-
-  f.addEventListener('input', (ev) => {
-    const campo = ev.target;
-    if (campo.getAttribute('aria-invalid') === 'true' && campo.value.trim()) marcarErro(campo, '');
-  });
-
-  f.addEventListener('submit', (ev) => {
-    ev.preventDefault();
-    const via = ev.submitter && ev.submitter.value === 'email' ? 'email' : 'whatsapp';
-    const nome = f.elements.nome, contacto = f.elements.contacto;
-    const verificar = [
-      [nome, nome.value.trim() ? '' : 'Escreve o teu nome.'],
-      [idade, idade.value.trim() ? '' : 'Diz-nos a tua idade.'],
-      [contacto, contacto.value.trim() || via === 'whatsapp' ? '' : 'Para enviares por email, deixa um email ou um número de telemóvel para te respondermos.'],
-    ];
-    let primeiro = null;
-    verificar.forEach(([campo, msg]) => { marcarErro(campo, msg); if (msg && !primeiro) primeiro = campo; });
-    if (primeiro) { estado.hidden = true; primeiro.focus(); return; }
-
-    const linhas = [
-      'Olá! 👋 Gostava de me juntar ao Grupo de Jovens da Camacha.',
-      '',
-      'Nome: ' + nome.value.trim(),
-      'Idade: ' + idade.value.trim(),
-    ];
-    if (contacto.value.trim()) linhas.push('Contacto: ' + contacto.value.trim());
-    const extra = f.elements.mensagem.value.trim();
-    if (extra) linhas.push('', extra);
-
-    if (via === 'whatsapp') {
-      window.open('https://wa.me/351934544799?text=' + encodeURIComponent(linhas.join('\n')), '_blank', 'noopener');
-      estado.textContent = 'Pronto! 🎉 O WhatsApp abriu com o teu pedido. Só falta carregares em enviar. Se não abriu, manda-nos mensagem para o 934 544 799.';
-    } else {
-      const assunto = 'Pedido para entrar no grupo – ' + nome.value.trim();
-      window.location.href = 'mailto:agora@gjcamacha.pt?subject=' + encodeURIComponent(assunto) + '&body=' + encodeURIComponent(linhas.join('\r\n'));
-      estado.textContent = 'Pronto! 🎉 O teu email abriu com o pedido. Só falta carregares em enviar. Se não abriu, manda-nos um email para agora@gjcamacha.pt.';
-    }
-    estado.hidden = false;
-  });
-})();
-</script>
-<script src="js/site.js" defer></script>
 </body>
 </html>
