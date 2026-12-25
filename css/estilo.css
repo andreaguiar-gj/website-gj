@@ -17,7 +17,6 @@
 
   *, *::before, *::after { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; }
-  .js:not(.epoca-parto) .faixa { display: none; }
 
   /* Deslizar suave só nos cliques dentro da página: a classe entra depois de a página carregar,
      por isso quem chega de outra página (ex.: index.html#contactos) vai direto ao sítio, sem percorrer a página toda. */
@@ -91,16 +90,7 @@
   .menu a:hover { color: var(--azul); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .35em; text-decoration-color: var(--laranja); }
   .cabecalho .botao { min-height: 2.6rem; padding: .5rem 1.2rem; font-size: 1rem; }
   /* Missas do Parto em destaque, de 1 de dezembro até ao dia em que cantamos */
-  .menu-parto small { display: none; }
-  .epoca-parto .menu .menu-parto a { gap: .4rem; padding: .4rem .8rem .4rem .65rem; margin-block: -.4rem; border-radius: 999px; background: #FCEBD8; box-shadow: inset 0 0 0 1.5px rgba(205,103,2,.4); }
-  .epoca-parto .menu .menu-parto a:hover { text-decoration: none; background: #F9DCBC; color: var(--marinho); }
-  .epoca-parto .menu .menu-parto svg { width: 1rem; height: 1rem; }
-  .epoca-parto .menu { gap: 1.1rem; }
-  .epoca-parto .menu .menu-institucional { padding-left: 1.1rem; }
-  @media (prefers-reduced-motion: no-preference) {
-    .epoca-parto .menu-parto svg { animation: cintilar 3.2s ease-in-out infinite; }
-    @keyframes cintilar { 0%, 68%, 100% { transform: scale(1) rotate(0); } 80% { transform: scale(1.5) rotate(30deg); } 90% { transform: scale(.9) rotate(0); } }
-  }
+
   /* Associação: à parte, depois das páginas do grupo */
   .menu .menu-institucional { height: 1.9rem; align-items: center; padding-left: 1.25rem; border-left: 1px solid rgba(15,24,59,.2); }
   .menu-institucional a { display: inline-flex; align-items: center; gap: .45rem; font-size: .95rem; color: var(--azul); }
@@ -130,13 +120,7 @@
     .js .cabecalho.menu-aberto .menu li { display: block; }
     .js .cabecalho.menu-aberto .menu a { display: flex; padding: .9rem 0; font-size: 1.2rem; border-bottom: 1px solid rgba(15,24,59,.1); }
     .js .cabecalho.menu-aberto .menu li:nth-last-child(2) a { border-bottom: 0; }
-    .js.epoca-parto .cabecalho.menu-aberto .menu .menu-parto { margin: .6rem 0 .4rem; }
-    .js.epoca-parto .cabecalho.menu-aberto .menu .menu-parto a {
-      display: grid; grid-template-columns: auto 1fr; gap: .15rem .7rem; align-items: center;
-      padding: .85rem 1rem; margin: 0; border: 0; border-radius: .75rem; font-size: 1.2rem; line-height: 1.3;
-    }
-    .js.epoca-parto .cabecalho.menu-aberto .menu .menu-parto svg { grid-row: span 2; width: 1.25rem; height: 1.25rem; }
-    .js.epoca-parto .cabecalho.menu-aberto .menu-parto .parto-longo { display: block; font-size: .9rem; font-weight: 600; color: rgba(15,24,59,.72); }
+
     .js .cabecalho.menu-aberto .menu .menu-institucional { height: auto; padding: 0; border-left: 0; margin-top: .6rem; }
     .js .cabecalho.menu-aberto .menu-institucional a {
       display: grid; grid-template-columns: auto 1fr; gap: .15rem .8rem; align-items: center; line-height: 1.3;
@@ -368,96 +352,21 @@
   .botao-contorno-claro:hover { border-color: var(--branco); background: rgba(255,255,255,.1); }
 
   /* Faixa de anúncio (1 a 24 de dezembro) */
-  .faixa { background: var(--marinho); color: var(--branco); font-size: .95rem; font-weight: 650; }
-  .faixa a { display: flex; justify-content: center; align-items: center; gap: .6rem; padding: .6rem var(--margem); text-decoration: none; text-align: center; line-height: 1.3; }
-  .faixa a:hover span { text-decoration: underline; text-decoration-color: var(--laranja-claro); text-underline-offset: .25em; }
-  .faixa svg { width: 1rem; height: 1rem; flex: none; color: var(--laranja-claro); }
-  .menu .menu-destaque { display: inline-flex; align-items: center; gap: .35rem; }
-  .menu .menu-destaque svg { width: .9rem; height: .9rem; color: var(--laranja); flex: none; }
+
   .menu li, .menu a { flex-shrink: 0; }
 
   /* Contagem e as nove bolinhas */
-  .contagem {
-    display: inline-flex; align-items: center; gap: .5rem; margin: 0 0 1.25rem;
-    padding: .45rem 1.1rem; border-radius: 999px; font-weight: 750; font-size: 1.0625rem;
-    background: rgba(15,24,59,.35); border: 2px solid rgba(255,255,255,.38); color: var(--branco);
-  }
-  .contagem svg { width: 1.1rem; height: 1.1rem; flex: none; color: var(--laranja-claro); }
-  .novena { display: flex; flex-wrap: wrap; gap: .45rem; list-style: none; margin: 0 0 1.75rem; padding: 0; }
-  .novena li {
-    width: 2rem; height: 2rem; border-radius: 50%; display: grid; place-items: center;
-    border: 2px solid rgba(255,255,255,.55); font-size: .85rem; font-weight: 800; color: var(--branco);
-  }
-  .novena li.feito { background: rgba(255,255,255,.55); color: var(--azul-escuro); border-color: transparent; }
-  .novena li.hoje { background: var(--laranja); border-color: var(--laranja); color: var(--marinho); transform: scale(1.18); }
 
   /* Topo de madrugada */
-  .parto-topo {
-    position: relative; overflow: hidden; color: var(--branco);
-    background: linear-gradient(180deg, #070B22 0%, var(--marinho) 32%, #2A3A7C 62%, #7D587A 82%, #E2873A 100%);
-    min-height: min(calc(100svh - 4.75rem), 56rem);
-    display: flex; flex-direction: column;
-  }
-  .parto-topo .estrelas { position: absolute; inset: 0; width: 100%; height: 100%; }
-  .parto-topo .contentor { position: relative; z-index: 1; padding-top: clamp(3rem, 7vw, 5.5rem); }
-  .parto-topo .mao { display: inline-block; font-size: 2.1rem; color: var(--laranja-claro); transform: rotate(-4deg); margin-bottom: .5rem; }
-  .parto-topo h1 {
-    font-size: clamp(3.25rem, 1.5rem + 6.2vw, 7.25rem); line-height: .9; letter-spacing: -.035em; font-stretch: 82%;
-    margin-bottom: 1.25rem; max-width: 11ch;
-  }
-  .parto-lead { font-size: clamp(1.125rem, 1rem + .5vw, 1.4rem); max-width: 33rem; color: rgba(255,255,255,.9); margin-bottom: 1.5rem; }
-  .arte-parto { position: relative; display: block; width: 100%; height: max(clamp(13rem, 30vw, 27rem), calc(100vw * 460 / 2400)); margin-top: auto; }
+
   @media (prefers-reduced-motion: no-preference) {
-    .arte-parto .passo { animation: pisar .35s cubic-bezier(.3,1.4,.5,1) both; animation-delay: calc(.4s + var(--i) * .13s); }
-    .arte-parto .janela { animation: acender 1.2s ease-out 2.2s both; }
+
     @keyframes acender { from { opacity: .15; } to { opacity: 1; } }
   }
 
   /* Programa */
-  .programa { background: var(--marinho); color: var(--branco); }
-  .programa .intro { color: rgba(255,255,255,.86); margin-bottom: 1.5rem; }
-  .aviso-provisorio {
-    max-width: 40rem; margin: 0 0 2.5rem; padding: .9rem 1.1rem; border-radius: .75rem;
-    background: rgba(255,255,255,.08); border-left: .35rem solid var(--laranja); color: rgba(255,255,255,.92); font-size: 1rem;
-  }
-  .aviso-provisorio a { color: var(--laranja-claro); font-weight: 700; text-underline-offset: .25em; }
-  .programa-lista { list-style: none; margin: 0 0 2.5rem; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.75rem 1.5rem; }
-  .dia {
-    position: relative; display: grid; grid-template-columns: 3.25rem minmax(0, 1fr); gap: .1rem 1rem; align-items: center;
-    background: var(--branco); color: var(--marinho); border-radius: 1.25rem; padding: 1.1rem 1.4rem;
-    box-shadow: .35rem .35rem 0 var(--azul);
-    transition: transform .2s ease, opacity .2s ease;
-  }
-  .dia-num { grid-row: span 3; font-size: 3.5rem; font-weight: 800; line-height: .8; font-stretch: 78%; color: var(--azul); text-align: center; }
-  .dia-data { font-weight: 800; font-size: 1.25rem; line-height: 1.2; }
-  .dia-semana { color: var(--texto-suave); font-size: 1rem; line-height: 1.3; }
-  .dia-hora { font-weight: 700; font-size: 1rem; display: flex; align-items: center; gap: .35rem; }
-  .dia-hora svg { width: 1rem; height: 1rem; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; }
-  .dia-nota { grid-column: 1 / -1; margin: .6rem 0 0; font-size: .95rem; color: var(--texto-suave); }
-  .dia-etiqueta {
-    position: absolute; top: -.75rem; right: 1rem; padding: .15rem .7rem; border-radius: 999px;
-    background: var(--marinho); color: var(--branco); font-size: .85rem; font-weight: 800;
-  }
-  .dia-etiqueta:empty { display: none; }
-  .dia.hoje { background: var(--laranja); box-shadow: .35rem .35rem 0 var(--branco); transform: rotate(-1.5deg) scale(1.04); }
-  .dia.hoje .dia-num, .dia.hoje .dia-semana { color: var(--marinho); }
-  .dia.feito { opacity: .5; }
-  @media (max-width: 900px) { .programa-lista { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-  @media (max-width: 560px) { .programa-lista { grid-template-columns: 1fr; } }
 
   /* O que são */
-  .oque .contentor { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); gap: 2.5rem clamp(2.5rem, 6vw, 6rem); align-items: center; }
-  .oque-texto p { max-width: var(--medida); color: var(--texto-suave); }
-  .oque { background: var(--ceu); }
-  .selo-nove {
-    justify-self: center; width: clamp(12rem, 22vw, 17rem); aspect-ratio: 1; border-radius: 50%;
-    display: grid; place-items: center; text-align: center; transform: rotate(8deg);
-    background: var(--laranja); color: var(--marinho);
-    box-shadow: 0 0 0 .5rem var(--branco), .6rem .7rem 0 .5rem var(--marinho);
-  }
-  .selo-nove strong { display: block; font-size: clamp(5rem, 9vw, 7.5rem); line-height: .8; font-stretch: 78%; letter-spacing: -.04em; }
-  .selo-nove span { display: block; font-weight: 800; font-size: clamp(1rem, .8rem + .6vw, 1.35rem); line-height: 1.1; padding-inline: 1.5rem; }
-  @media (max-width: 820px) { .oque .contentor { grid-template-columns: 1fr; } .selo-nove { justify-self: start; } }
 
   /* Convite no fim da página */
 
@@ -465,7 +374,6 @@
   .destaque .botoes { margin-top: .25rem; }
 
   .visualmente-oculto { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
-  @media (max-width: 640px) { .parto-topo .estrelas use { opacity: .4; } }
 
   /* Redes sociais */
 
@@ -477,63 +385,8 @@
   .ajuda { margin: .35rem 0 0; font-size: .9rem; color: var(--texto-suave); }
 
   /* A nossa Missa do Parto («Vem na Fé») */
-  .nossa-missa {
-    position: relative; max-width: 34rem; margin: 2.25rem 0 0;
-    background: var(--branco); color: var(--marinho); border-radius: 1.5rem;
-    padding: 1.5rem 1.75rem 1.75rem; transform: rotate(-1.2deg);
-    box-shadow: .5rem .5rem 0 var(--laranja);
-  }
-  .parto-topo .nossa-missa .mao { position: absolute; top: -2.75rem; right: 1.25rem; margin: 0; font-size: 2.2rem; color: var(--laranja-claro); transform: rotate(6deg); }
-  .nossa-nome { margin: 0 0 .35rem; font-size: clamp(2rem, 1.4rem + 2vw, 2.75rem); font-weight: 800; line-height: 1; letter-spacing: -.02em; font-stretch: 85%; color: var(--azul-escuro); }
-  .nossa-missa p { color: var(--texto-suave); margin-bottom: 1rem; }
-  .nossa-missa .contagem-escura { background: var(--ceu); border-color: transparent; color: var(--marinho); }
-  .nossa-missa .contagem-escura svg { color: var(--laranja); }
-  .dia.nossa { background: var(--azul); color: var(--branco); box-shadow: .35rem .35rem 0 var(--laranja); transform: rotate(1.2deg); }
-  .dia.nossa .dia-num, .dia.nossa .dia-semana { color: var(--branco); }
-  .dia-nome { grid-column: 2; margin: .35rem 0 0; font-weight: 800; font-size: 1.15rem; line-height: 1.2; }
-  .dia-selo {
-    position: absolute; bottom: -.8rem; right: 1rem; padding: .2rem .75rem; border-radius: 999px;
-    background: var(--laranja); color: var(--marinho); font-size: .85rem; font-weight: 800;
-  }
-  .dia.nossa.hoje { background: var(--laranja); box-shadow: .35rem .35rem 0 var(--branco); }
-  .dia.nossa.hoje .dia-num, .dia.nossa.hoje .dia-semana, .dia.nossa.hoje .dia-nome { color: var(--marinho); }
-  .dia.nossa.hoje .dia-selo { background: var(--marinho); color: var(--branco); }
-  .novena li.nossa { border-color: var(--laranja-claro); border-width: 3px; box-shadow: 0 0 0 3px rgba(233,138,44,.35); }
-  .dia { align-content: center; }
 
   /* A nossa missa: cartão verde com as cores do folheto, abre o PDF */
-  .folheto {
-    --verde: #576611; --creme: #F7F4CA;
-    position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1.75rem; align-items: center;
-    max-width: 40rem; margin: .5rem 0 3rem; padding: 2rem 2rem 2.25rem 2.25rem; border-radius: 1.5rem;
-    background: var(--verde); color: var(--creme); text-decoration: none;
-    box-shadow: .45rem .45rem 0 var(--laranja); transform: rotate(-1deg);
-    transition: transform .2s ease, box-shadow .2s ease;
-  }
-  a.folheto:hover { transform: rotate(-1deg) translateY(-4px); box-shadow: .55rem .7rem 0 var(--laranja); }
-  a.folheto:focus-visible { outline: 3px solid var(--laranja-claro); outline-offset: 5px; }
-  .folheto-texto { display: grid; gap: .3rem; justify-items: start; }
-  .folheto-data { font-weight: 800; font-size: 1.4rem; line-height: 1.1; }
-  .folheto-data strong { display: block; font-size: 4.5rem; line-height: .85; font-stretch: 78%; }
-  .folheto-meta, .folheto-nota { color: rgba(247,244,202,.85); font-size: 1rem; }
-  .folheto-meta { font-weight: 700; }
-  .folheto-nome { margin-top: .5rem; font-weight: 800; font-size: 1.75rem; line-height: 1.15; }
-  .folheto-texto { grid-column: 1; grid-row: 1; }
-  .folheto-capa { grid-column: 2; grid-row: 1 / span 2; }
-  .folheto-acao { grid-column: 1; grid-row: 2; justify-self: start; align-self: start; white-space: nowrap; display: inline-flex; align-items: center; gap: .5rem; margin-top: -.5rem; padding: .6rem 1.15rem; border-radius: 999px; background: var(--creme); color: var(--verde); font-weight: 800; }
-  a.folheto:hover .folheto-acao { background: var(--branco); }
-  .folheto-acao svg { flex: none; width: 1.15rem; height: 1.15rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
-  .folheto-capa { width: 10.5rem; height: auto; border-radius: .35rem; box-shadow: 0 .75rem 1.5rem rgba(0,0,0,.35); transform: rotate(4deg); }
-  .folheto .dia-selo { bottom: -.9rem; right: 1.75rem; }
-  .folheto .dia-etiqueta { top: -.8rem; right: 1.75rem; }
-  @media (max-width: 560px) {
-    .folheto { grid-template-columns: minmax(0, 1fr) 6.75rem; gap: 1rem; padding: 1.5rem 1.25rem 1.9rem 1.5rem; }
-    .folheto-capa { width: 6.75rem; grid-row: 1; }
-    .folheto-acao { grid-column: 1 / -1; justify-self: stretch; justify-content: center; margin-top: 0; }
-    .folheto-data strong { font-size: 3.6rem; }
-    .folheto-nome { font-size: 1.45rem; }
-  }
-  @media (max-width: 360px) { .folheto-acao { white-space: normal; text-align: center; padding-inline: .9rem; } }
 
   /* Página Cerimónias */
   .autocolante-marinho {
@@ -700,7 +553,7 @@
   @media (max-width: 900px) { .contacto-cartoes { grid-template-columns: 1fr; max-width: 34rem; } }
 
   /* Polimento: espaçamentos coerentes entre título, introdução e conteúdo */
-  .intro-dicas, .membros-seccao .intro { color: var(--texto-suave); margin-bottom: 2.75rem; }
+   .membros-seccao .intro { color: var(--texto-suave); margin-bottom: 2.75rem; }
   .pagina-404 .topo h1 { font-size: clamp(2.5rem, 1.4rem + 4.4vw, 5rem); }
 
   /* Polimento: cartões em grelha de 4 com texto mais confortável */
@@ -754,3 +607,7 @@
     .rodape-lista-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1.25rem; }
     .rodape-base { flex-direction: column; }
   }
+
+  /* Destaque da época (Boas Festas): esconde-se sozinho depois da data em build.py, e a onda do topo passa a marinho */
+  .fim-destaque .destaque { display: none; }
+  .fim-destaque .cor-destaque { fill: var(--marinho); }
